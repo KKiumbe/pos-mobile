@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "TableFlow",
+    "slug": "tableflow-mobile",
+    "scheme": "tableflowmobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "app.tableflow.mobile"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
